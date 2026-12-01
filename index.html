@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vitrine Digital para Estúdios de Unhas · Agenda cheia</title>
+<meta name="description" content="Site profissional + campanha local para manicures, nail designers e estúdios de unhas. Agenda cheia sem depender do algoritmo do Instagram.">
+<meta name="theme-color" content="#2A2426">
+<meta property="og:title" content="Agenda cheia, sem depender do algoritmo do Instagram">
+<meta property="og:description" content="Seu estúdio encontrado no Google e um site que manda a cliente pronta para agendar.">
+<meta property="og:image" content="assets/hero-poster.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><span id="progress"></span></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a href="#topo" class="brand">Vitrine<span>Digital</span></a>
+  <a href="#planos" class="btn btn-sm btn-rose">Ver planos</a>
+</header>
+
+<main id="topo">
+
+<!-- 1. HERO -->
+<section class="hero" id="hero">
+  <div class="hero-media" aria-hidden="true">
+    <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/hero-poster.jpg">
+      <source src="assets/hero-manicure.mp4" type="video/mp4">
+    </video>
+    <div class="hero-shade"></div>
+  </div>
+
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow" data-reveal>Para manicures, nail designers e estúdios de unhas</p>
+      <h1 class="split" data-split>Agenda cheia, sem depender do <em>algoritmo do Instagram.</em></h1>
+      <p class="lead" data-reveal style="--d:.5s">Seu estúdio encontrado no Google e um site que mostra seu trabalho, filtra curiosas e manda a cliente <b>pronta para agendar</b>.</p>
+      <div class="hero-ctas" data-reveal style="--d:.7s">
+        <a href="#planos" class="btn btn-rose">Quero minha vitrine</a>
+        <a href="#problema" class="btn btn-ghost">Entender como funciona ↓</a>
+      </div>
+      <ul class="hero-proof" data-reveal style="--d:.9s">
+        <li>✓ Pagamento único</li>
+        <li>✓ Sem mensalidade</li>
+        <li>✓ No ar em poucos dias</li>
+      </ul>
+    </div>
+
+    <div class="hero-phone" data-reveal style="--d:.4s">
+      <div class="phone float">
+        <div class="screen">
+          <div class="screen-scroll">
+            <p class="ph-brand">Seu Estúdio</p>
+            <p class="ph-url">seuestudio.com.br</p>
+            <div class="ph-photo"><img src="assets/unhas-1.jpg" alt="" data-fallback></div>
+            <div class="ph-row"><span>Alongamento em gel</span><b>R$ 150</b></div>
+            <div class="ph-row"><span>Manutenção</span><b>R$ 100</b></div>
+            <div class="ph-row"><span>Pé e mão</span><b>R$ 60</b></div>
+            <div class="ph-row"><span>Nail art</span><b>a partir de R$ 15</b></div>
+            <div class="ph-photo small"><img src="assets/unhas-2.jpg" alt="" data-fallback></div>
+            <div class="ph-row"><span>Sinal para reservar</span><b>30%</b></div>
+            <div class="ph-row"><span>Tolerância de atraso</span><b>15 min</b></div>
+          </div>
+          <span class="ph-btn">Agendar pelo WhatsApp</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <a href="#problema" class="scroll-hint" aria-label="Rolar para baixo"><span></span></a>
+</section>
+
+<!-- 2. PROBLEMA -->
+<section class="sec light" id="problema">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>O problema silencioso</p>
+    <h2 data-reveal>Toda cliente que desiste em silêncio vai para a <em>concorrente.</em></h2>
+
+    <div class="problem-grid">
+      <!-- Google mock -->
+      <div class="mock-card" data-reveal>
+        <div class="photo-bg"><img src="assets/pesquisa-google.jpg" alt="Mulher pesquisando no celular" data-fallback></div>
+        <div class="google" id="google-mock">
+          <div class="g-bar">
+            <svg viewBox="0 0 24 24" class="g-ico" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <span id="g-typed"></span><span class="caret"></span>
+          </div>
+          <ul class="g-results" id="g-results">
+            <li><b>Studio Unhas da Rua de Cima</b><span>★ 4,9 · 350 m · Aberto agora</span></li>
+            <li><b>Espaço Nail Designer</b><span>★ 4,8 · 800 m · Site · Agendar</span></li>
+            <li class="g-miss"><b>Seu estúdio</b><span>Não aparece</span></li>
+          </ul>
+        </div>
+        <p class="mock-cap"><b>1.</b> Ela pesquisa “manicure perto de mim”. Seu estúdio não aparece; a concorrente aparece.</p>
+      </div>
+
+      <!-- WhatsApp mock -->
+      <div class="mock-card" data-reveal style="--d:.15s">
+        <div class="wa" id="wa-mock">
+          <div class="wa-head"><span class="wa-av"></span><div><b>Seu WhatsApp</b><small id="wa-count">0 mensagens não lidas</small></div></div>
+          <div class="wa-body" id="wa-body"></div>
+        </div>
+        <p class="mock-cap"><b>2.</b> Clica na bio e cai num WhatsApp sem preços nem regras. Pergunta e fica esperando.</p>
+      </div>
+
+      <div class="mock-card pain" data-reveal style="--d:.3s">
+        <div class="pain-clock">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" fill="none" stroke="currentColor" stroke-width="4" opacity=".25"/><circle class="clock-arc" cx="60" cy="60" r="52" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path class="clock-hand" d="M60 60V22" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><circle cx="60" cy="60" r="5" fill="currentColor"/></svg>
+        </div>
+        <h3>Você responde entre uma cliente e outra</h3>
+        <p>“Qual o valor?” “Tem horário?” o dia todo. E muitas somem sem agendar.</p>
+        <p class="pain-tag">Segunda a quarta: agenda vazia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. SOLUÇÃO -->
+<section class="sec nude" id="solucao">
+  <div class="wrap split-2">
+    <div>
+      <p class="eyebrow" data-reveal>A solução · sua vitrine digital</p>
+      <h2 data-reveal>Uma recepcionista que trabalha <em>24h por você.</em></h2>
+      <ol class="steps">
+        <li data-reveal style="--d:.1s"><span>1</span><div><b>Mostra seu trabalho</b><p>Galeria com suas melhores unhas.</p></div></li>
+        <li data-reveal style="--d:.2s"><span>2</span><div><b>Filtra curiosas</b><p>A tabela de valores responde antes da conversa.</p></div></li>
+        <li data-reveal style="--d:.3s"><span>3</span><div><b>Explica suas regras</b><p>Sinal, atraso e cancelamento, sem constrangimento.</p></div></li>
+        <li data-reveal style="--d:.4s"><span>4</span><div><b>Entrega a cliente pronta</b><p>Ela chega no WhatsApp para agendar, não para perguntar.</p></div></li>
+      </ol>
+    </div>
+    <div class="sol-visual" data-reveal style="--d:.2s">
+      <div class="sol-photo"><img src="assets/unhas-3.jpg" alt="Unhas em gel recém-feitas" data-fallback></div>
+      <div class="bubble b1">✓ Viu os preços</div>
+      <div class="bubble b2">✓ Leu as regras</div>
+      <div class="bubble b3">“Oi! Quero agendar alongamento sexta às 15h 💅”</div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. GOOGLE + INSTAGRAM -->
+<section class="sec light" id="google">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>Por que estar no Google + Instagram</p>
+    <h2 data-reveal>Quem te segue vê. Quem está procurando agora, <em>encontra.</em></h2>
+
+    <div class="toggle" role="tablist" data-reveal>
+      <button role="tab" aria-selected="false" data-tab="insta">Só Instagram</button>
+      <button role="tab" aria-selected="true" data-tab="full">Instagram + Google + site</button>
+      <span class="toggle-pill"></span>
+    </div>
+
+    <div class="compare" data-reveal>
+      <div class="compare-panel" data-panel="insta">
+        <div class="meter"><span style="--w:30%"></span></div>
+        <p class="meter-label">Alcance: só quem já te segue</p>
+        <ul class="ticks bad">
+          <li>Depende do algoritmo entregar seu post</li>
+          <li>Alcança quem já te conhece</li>
+          <li>Parou de postar, a agenda esfria</li>
+        </ul>
+      </div>
+      <div class="compare-panel active" data-panel="full">
+        <div class="meter"><span style="--w:92%"></span></div>
+        <p class="meter-label">Alcance: seguidoras + quem procura no bairro</p>
+        <ul class="ticks good">
+          <li>Aparece para quem pesquisa “manicure perto de mim”</li>
+          <li>Chega em mulheres do bairro que ainda não te conhecem</li>
+          <li>Trabalha enquanto você está atendendo</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. RECURSOS -->
+<section class="sec nude" id="recursos">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>O que seu site vai ter</p>
+    <h2 data-reveal>Tudo para a cliente <em>dizer sim.</em></h2>
+    <div class="features">
+      <article class="feature" data-reveal style="--d:.05s"><i class="ic">📖</i><h3>Catálogo de unhas</h3><p>Alongamentos, gel, pé e mão e nail art.</p></article>
+      <article class="feature" data-reveal style="--d:.1s"><i class="ic">💲</i><h3>Tabela de preços</h3><p>Valores claros. Menos “qual o valor?”.</p></article>
+      <article class="feature" data-reveal style="--d:.15s"><i class="ic">⏱</i><h3>Regras do estúdio</h3><p>Sinal, atraso e cancelamento.</p></article>
+      <article class="feature" data-reveal style="--d:.2s"><i class="ic">📸</i><h3>Galeria de fotos</h3><p>Seus melhores trabalhos em destaque.</p></article>
+      <article class="feature" data-reveal style="--d:.25s"><i class="ic">📍</i><h3>Mapa no Google</h3><p>A cliente chega sem se perder.</p></article>
+      <article class="feature" data-reveal style="--d:.3s"><i class="ic">💬</i><h3>Botão de WhatsApp</h3><p>Um toque e ela já está agendando.</p></article>
+    </div>
+    <div class="domain" data-reveal>
+      <span class="domain-tag">Bônus</span>
+      <p>Domínio próprio <b>grátis por 12 meses</b></p>
+      <p class="domain-url"><span id="domain-typed">seuestudio.com.br</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- 6. CAMPANHA -->
+<section class="sec dark" id="campanha">
+  <div class="wrap split-2">
+    <div>
+      <p class="eyebrow" data-reveal>O acelerador · campanha de 7 dias</p>
+      <h2 data-reveal>Suas unhas na tela das <em>mulheres do bairro.</em></h2>
+      <ol class="steps on-dark">
+        <li data-reveal style="--d:.1s"><span>1</span><div><b>Montamos o anúncio</b><p>Com suas melhores fotos e vídeos.</p></div></li>
+        <li data-reveal style="--d:.2s"><span>2</span><div><b>Ele aparece perto de você</b><p>No Instagram e no Facebook de mulheres a poucos quilômetros do estúdio.</p></div></li>
+        <li data-reveal style="--d:.3s"><span>3</span><div><b>Ela chama para agendar</b><p>Vê seu site e cai direto no seu WhatsApp.</p></div></li>
+      </ol>
+      <div class="bonus-ads" data-reveal style="--d:.4s">
+        <b>R$ 150 em anúncios já inclusos</b>
+        <span>Bônus no plano Vitrine + Atração: a verba dos 7 dias já está paga.</span>
+      </div>
+    </div>
+    <div class="radar-wrap" data-reveal style="--d:.2s">
+      <div class="radar" id="radar">
+        <span class="ring r1"></span><span class="ring r2"></span><span class="ring r3"></span>
+        <span class="sweep"></span>
+        <span class="pin">Seu estúdio</span>
+      </div>
+      <p class="radar-cap"><b id="radar-count">0</b> mulheres próximas alcançadas (simulação)</p>
+    </div>
+  </div>
+</section>
+
+<!-- 7. ROI -->
+<section class="sec light" id="roi">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>A matemática do retorno</p>
+    <h2 data-reveal>2 ou 3 clientes novas <em>já pagam o investimento.</em></h2>
+
+    <div class="calc" data-reveal>
+      <div class="calc-inputs">
+        <label>Alongamento (1ª visita) <output id="o-along">R$ 150</output>
+          <input type="range" id="i-along" min="60" max="300" step="10" value="150"></label>
+        <label>Manutenção <output id="o-manut">R$ 100</output>
+          <input type="range" id="i-manut" min="40" max="200" step="5" value="100"></label>
+        <label>Clientes novas <output id="o-cli">3</output>
+          <input type="range" id="i-cli" min="1" max="10" step="1" value="3"></label>
+        <label>Meses voltando (1 manutenção/mês) <output id="o-mes">3</output>
+          <input type="range" id="i-mes" min="1" max="12" step="1" value="3"></label>
+      </div>
+      <div class="calc-out">
+        <div class="calc-row"><span>Você investe uma vez</span><b>R$ 820</b></div>
+        <div class="calc-big">
+          <span>Essas clientes trazem</span>
+          <b id="r-total">R$ 1.350</b>
+        </div>
+        <div class="calc-bar"><span id="r-bar"></span><i id="r-mark" title="Investimento"></i></div>
+        <p class="calc-note" id="r-note">O plano se paga com <b>2 clientes</b>. O resto é lucro e elas continuam voltando.</p>
+      </div>
+    </div>
+    <p class="fine" data-reveal>Simulação: cada cliente nova faz o alongamento e volta 1 vez por mês para manutenção. Ajuste com os seus valores.</p>
+  </div>
+</section>
+
+<!-- 8. PLANOS -->
+<section class="sec nude" id="planos">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>Escolha seu plano</p>
+    <h2 data-reveal>Dois caminhos. Um deles enche a agenda <em>mais rápido.</em></h2>
+
+    <div class="plans">
+      <article class="plan" data-reveal style="--d:.05s">
+        <h3>Vitrine Digital</h3>
+        <p class="price"><small>R$</small>570</p>
+        <p class="price-sub">pagamento único · sem mensalidade</p>
+        <ul class="ticks good">
+          <li>Site profissional completo</li>
+          <li>Catálogo, preços, regras e galeria</li>
+          <li>Mapa e botão de WhatsApp</li>
+          <li>Domínio grátis por 12 meses</li>
+          <li class="off">Sem campanha de anúncios</li>
+        </ul>
+        <a class="btn btn-outline" data-wa="Oi! Vi a apresentação e quero o plano Vitrine Digital (R$ 570).">Quero a Vitrine Digital</a>
+      </article>
+
+      <article class="plan featured" data-reveal style="--d:.15s">
+        <span class="badge">Mais escolhido</span>
+        <h3>Vitrine + Atração de Clientes</h3>
+        <p class="price"><small>R$</small>820</p>
+        <p class="price-sub">pagamento único · sem mensalidade</p>
+        <ul class="ticks good">
+          <li>Tudo do plano Vitrine Digital</li>
+          <li>Campanha local por 7 dias</li>
+          <li><b>R$ 150 em anúncios já inclusos</b></li>
+          <li>Anúncio para mulheres da região</li>
+          <li>Foco em agendamentos na 1ª semana</li>
+        </ul>
+        <p class="value-note">Só R$ 250 a mais, e R$ 150 disso já voltam para você em anúncios.</p>
+        <a class="btn btn-rose shine" data-wa="Oi! Vi a apresentação e quero o plano Vitrine + Atração de Clientes (R$ 820).">Quero mais clientes</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 9. PRÓXIMOS PASSOS -->
+<section class="sec dark" id="passos">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>Próximos passos</p>
+    <h2 data-reveal>Seu site no ar em <em>poucos dias.</em></h2>
+    <div class="timeline">
+      <div class="tl-line"><span></span></div>
+      <div class="tl-step" data-reveal style="--d:.1s"><span>1</span><h3>Escolha seu plano</h3><p>Vitrine Digital (R$ 570) ou Vitrine + Atração de Clientes (R$ 820).</p></div>
+      <div class="tl-step" data-reveal style="--d:.25s"><span>2</span><h3>Envie fotos e tabela</h3><p>Pelo próprio WhatsApp. Nós organizamos tudo para você.</p></div>
+      <div class="tl-step" data-reveal style="--d:.4s"><span>3</span><h3>Site no ar</h3><p>Em poucos dias, com seu domínio e pronto para receber clientes.</p></div>
+    </div>
+    <div class="final-cta" data-reveal>
+      <p>Responda com o nome do plano e começamos hoje.</p>
+      <a class="btn btn-rose btn-lg shine" data-wa="Oi! Vi a apresentação e quero começar. Pode me explicar o próximo passo?">Chamar no WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p>Vitrine Digital · sites e campanhas para estúdios de unhas</p>
+</footer>
+
+<a class="sticky-cta" data-wa="Oi! Vi a apresentação e quero saber mais sobre a Vitrine Digital.">💬 Quero minha vitrine</a>
+
+<script src="script.js"></script>
+</body>
+</html>
