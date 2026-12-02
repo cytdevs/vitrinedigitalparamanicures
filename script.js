@@ -6,6 +6,26 @@ const PLANO_PRINCIPAL = 820;
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const brl = n => 'R$ ' + Math.round(n).toLocaleString('pt-BR');
 
+/* ---------- Sempre abrir no topo ----------
+   Sem isso, o navegador volta para onde a pessoa parou (ou para o #âncora
+   do link compartilhado) e a página abre no meio, pulando a abertura. */
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+const toTop = () => window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+toTop();
+addEventListener('load', toTop);
+addEventListener('pageshow', e => { if (e.persisted) toTop(); });
+
+// Botões internos rolam até a seção sem colocar #âncora no endereço
+document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
+  const id = a.getAttribute('href').slice(1);
+  const alvo = id === 'topo' ? document.body : document.getElementById(id);
+  if (!alvo) return;
+  e.preventDefault();
+  if (id === 'topo') window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+  else alvo.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+}));
+
 /* ---------- Links de WhatsApp ---------- */
 document.querySelectorAll('[data-wa]').forEach(a => {
   a.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(a.dataset.wa)}`;
