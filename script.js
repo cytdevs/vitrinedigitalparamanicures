@@ -58,6 +58,7 @@ document.querySelectorAll('[data-split]').forEach(el => {
 
 /* ---------- Revelar ao rolar ---------- */
 const onceVisible = (el, fn, threshold = 0.2) => {
+  if (!el) return; // seção não existe nesta página
   const io = new IntersectionObserver(([e]) => {
     if (e.isIntersecting) { fn(el); io.disconnect(); }
   }, { threshold });
@@ -73,14 +74,15 @@ document.querySelectorAll('.timeline').forEach(el => onceVisible(el, t => t.clas
 const nav = document.getElementById('nav');
 const bar = document.getElementById('progress');
 const sticky = document.querySelector('.sticky-cta');
-const planos = document.getElementById('planos');
+// CTA fixo some quando a seção de decisão (planos ou contato) está na tela
+const planos = document.getElementById('planos') || document.getElementById('contato');
 const onScroll = () => {
   const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
-  nav.classList.toggle('solid', y > 40);
-  bar.style.transform = `scaleX(${h > 0 ? y / h : 0})`;
-  const pr = planos.getBoundingClientRect();
-  const inPlans = pr.top < innerHeight && pr.bottom > 0;
-  sticky.classList.toggle('show', y > innerHeight * 0.8 && !inPlans);
+  nav?.classList.toggle('solid', y > 40);
+  if (bar) bar.style.transform = `scaleX(${h > 0 ? y / h : 0})`;
+  let inPlans = false;
+  if (planos) { const pr = planos.getBoundingClientRect(); inPlans = pr.top < innerHeight && pr.bottom > 0; }
+  sticky?.classList.toggle('show', y > innerHeight * 0.8 && !inPlans);
 };
 addEventListener('scroll', onScroll, { passive: true });
 onScroll();
@@ -137,7 +139,7 @@ const setTab = tab => {
   toggle.querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.tab === tab));
   document.querySelectorAll('.compare-panel').forEach(p => p.classList.toggle('active', p.dataset.panel === tab));
 };
-toggle.addEventListener('click', e => {
+toggle?.addEventListener('click', e => {
   const b = e.target.closest('button'); if (b) setTab(b.dataset.tab);
 });
 // Mostra primeiro o "antes" e depois vira para o "depois", para chamar atenção
@@ -176,7 +178,7 @@ onceVisible(radar, () => {
     d.style.top = 50 + Math.sin(ang) * rad + '%';
     radar.append(d);
     n++;
-    radarCount.textContent = (n * 37).toLocaleString('pt-BR');
+    if (radarCount) radarCount.textContent = (n * 37).toLocaleString('pt-BR');
     if (radar.querySelectorAll('.dot').length > 26) radar.querySelector('.dot').remove();
   };
   if (reduce) { for (let i = 0; i < 18; i++) add(); return; }
@@ -217,5 +219,7 @@ const calc = () => {
     ? `O plano se paga com <b>${precisa} cliente${precisa > 1 ? 's' : ''}</b>. Sobram <b>${brl(lucro)}</b>, e elas continuam voltando.`
     : `Com esses números, o plano se paga com <b>${precisa} clientes novas</b>.`;
 };
-Object.values(inputs).forEach(i => i.addEventListener('input', calc));
-onceVisible($('r-total'), calc, 0.5);
+if (inputs.along) {
+  Object.values(inputs).forEach(i => i.addEventListener('input', calc));
+  onceVisible($('r-total'), calc, 0.5);
+}

@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vitrine Digital · Estratégia para estúdios de unhas</title>
+<meta name="description" content="Site, redes sociais, Google Maps posicionado e tráfego pago local trabalhando juntos para encher a agenda de manicures, nail designers e estúdios de unhas.">
+<meta name="theme-color" content="#2A2426">
+<meta property="og:title" content="Seu estúdio encontrado, escolhido e agendado">
+<meta property="og:description" content="Site + redes sociais + Google Maps + anúncios locais: a estratégia completa para lotar a agenda do seu estúdio.">
+<meta property="og:image" content="https://vitrinedigitalparastudios.vercel.app/assets/hero-poster.jpg">
+<meta property="og:url" content="https://vitrinedigitalparastudios.vercel.app/apresentacao">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/apresentacao/apresentacao.css">
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><span id="progress"></span></div>
+
+<header class="nav" id="nav">
+  <a href="#topo" class="brand">Vitrine<span>Digital</span></a>
+  <a href="#estrategia" class="btn btn-sm btn-rose">Ver a estratégia</a>
+</header>
+
+<main id="topo">
+
+<!-- 1. HERO -->
+<section class="hero" id="hero">
+  <div class="hero-media" aria-hidden="true">
+    <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="/assets/hero-poster.jpg">
+      <source src="/assets/hero-manicure.mp4" type="video/mp4">
+    </video>
+    <div class="hero-shade"></div>
+  </div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow" data-reveal>Para manicures, nail designers e estúdios de unhas</p>
+      <h1 class="split" data-split>Seu estúdio encontrado, escolhido e <em>agendado.</em></h1>
+      <p class="lead" data-reveal style="--d:.5s">Site, redes sociais, Google Maps e anúncios locais trabalhando <b>juntos</b> para levar mulheres do seu bairro direto para a sua agenda.</p>
+      <div class="hero-ctas" data-reveal style="--d:.7s">
+        <a href="#estrategia" class="btn btn-rose">Conhecer a estratégia</a>
+        <a href="#problema" class="btn btn-ghost">Por que isso importa ↓</a>
+      </div>
+      <ul class="pillar-chips" data-reveal style="--d:.9s">
+        <li>Site profissional</li><li>Redes sociais</li><li>Google Maps</li><li>Tráfego pago local</li>
+      </ul>
+    </div>
+    <div class="hero-phone" data-reveal style="--d:.4s">
+      <div class="phone float">
+        <div class="screen">
+          <div class="screen-scroll">
+            <p class="ph-brand">Seu Estúdio</p>
+            <p class="ph-url">seuestudio.com.br</p>
+            <div class="ph-photo"><img src="/assets/unhas-1.jpg" alt="" data-fallback></div>
+            <div class="ph-row"><span>Alongamento em gel</span><b>2h</b></div>
+            <div class="ph-row"><span>Manutenção</span><b>1h30</b></div>
+            <div class="ph-row"><span>Pé e mão</span><b>1h</b></div>
+            <div class="ph-row"><span>Nail art</span><b>✓</b></div>
+            <div class="ph-photo small"><img src="/assets/unhas-2.jpg" alt="" data-fallback></div>
+            <div class="ph-row"><span>Sinal para reservar</span><b>✓</b></div>
+            <div class="ph-row"><span>Tolerância de atraso</span><b>15 min</b></div>
+          </div>
+          <span class="ph-btn">Agendar pelo WhatsApp</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <a href="#problema" class="scroll-hint" aria-label="Rolar para baixo"><span></span></a>
+</section>
+
+<!-- 2. PROBLEMA -->
+<section class="sec light" id="problema">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>O problema silencioso</p>
+    <h2 data-reveal>Toda cliente que desiste em silêncio vai para a <em>concorrente.</em></h2>
+    <div class="problem-grid">
+      <div class="mock-card" data-reveal>
+        <div class="photo-bg"><img src="/assets/pesquisa-google.jpg" alt="Mulher pesquisando no celular" data-fallback></div>
+        <div class="google" id="google-mock">
+          <div class="g-bar">
+            <svg viewBox="0 0 24 24" class="g-ico" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <span id="g-typed"></span><span class="caret"></span>
+          </div>
+          <ul class="g-results" id="g-results">
+            <li><b>Studio Unhas da Rua de Cima</b><span>★ 4,9 · 350 m · Aberto agora</span></li>
+            <li><b>Espaço Nail Designer</b><span>★ 4,8 · 800 m · Site · Agendar</span></li>
+            <li class="g-miss"><b>Seu estúdio</b><span>Não aparece</span></li>
+          </ul>
+        </div>
+        <p class="mock-cap"><b>1.</b> Ela pesquisa “manicure perto de mim”. A concorrente aparece; você não.</p>
+      </div>
+      <div class="mock-card" data-reveal style="--d:.15s">
+        <div class="wa" id="wa-mock">
+          <div class="wa-head"><span class="wa-av"></span><div><b>Seu WhatsApp</b><small id="wa-count">0 mensagens não lidas</small></div></div>
+          <div class="wa-body" id="wa-body"></div>
+        </div>
+        <p class="mock-cap"><b>2.</b> Chega no WhatsApp sem ver seu trabalho, regras ou serviços. Pergunta, espera e some.</p>
+      </div>
+      <div class="mock-card pain" data-reveal style="--d:.3s">
+        <div class="pain-clock">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" fill="none" stroke="currentColor" stroke-width="4" opacity=".25"/><circle class="clock-arc" cx="60" cy="60" r="52" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path class="clock-hand" d="M60 60V22" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><circle cx="60" cy="60" r="5" fill="currentColor"/></svg>
+        </div>
+        <h3>Você vive refém do algoritmo</h3>
+        <p>Parou de postar, a agenda esfria. E as perguntas repetidas tomam o tempo que deveria ser de atendimento.</p>
+        <p class="pain-tag">Segunda a quarta: agenda vazia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. ESTRATÉGIA: 4 PILARES -->
+<section class="sec nude" id="estrategia">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>A estratégia</p>
+    <h2 data-reveal>Quatro frentes, um objetivo: <em>agenda cheia.</em></h2>
+    <p class="intro" data-reveal>Cada canal sozinho ajuda um pouco. Juntos, eles formam um caminho completo: a cliente <b>descobre</b> você, <b>confia</b> no seu trabalho e <b>agenda</b> sem precisar perguntar tudo.</p>
+
+    <div class="pillars" role="tablist" data-reveal>
+      <button class="pillar-tab active" role="tab" aria-selected="true" data-pillar="site"><span>01</span>Site profissional</button>
+      <button class="pillar-tab" role="tab" aria-selected="false" data-pillar="redes"><span>02</span>Redes sociais</button>
+      <button class="pillar-tab" role="tab" aria-selected="false" data-pillar="maps"><span>03</span>Google Maps</button>
+      <button class="pillar-tab" role="tab" aria-selected="false" data-pillar="ads"><span>04</span>Tráfego pago local</button>
+    </div>
+
+    <div class="pillar-stage" data-reveal>
+      <article class="pillar-panel active" data-panel="site">
+        <div class="pp-text">
+          <p class="pp-role">Converte</p>
+          <h3>Site profissional: sua recepcionista 24h</h3>
+          <p>O lugar onde a cliente decide. Tudo o que ela pergunta no WhatsApp já está respondido antes da conversa.</p>
+          <ul class="ticks good">
+            <li>Catálogo de serviços: alongamentos, gel, pé e mão, nail art</li>
+            <li>Tabela de serviços clara e regras do estúdio (sinal, atraso, cancelamento)</li>
+            <li>Galeria com seus melhores trabalhos</li>
+            <li>Localização no mapa e botão direto para o WhatsApp</li>
+            <li>Domínio próprio: seuestudio.com.br</li>
+          </ul>
+        </div>
+        <div class="pp-visual"><div class="pp-photo"><img src="/assets/unhas-3.jpg" alt="Unhas feitas no estúdio" data-fallback></div><span class="pp-badge">Aberto 24h</span></div>
+      </article>
+
+      <article class="pillar-panel" data-panel="redes">
+        <div class="pp-text">
+          <p class="pp-role">Gera confiança</p>
+          <h3>Redes sociais: um perfil que vende sozinho</h3>
+          <p>Quem chega no seu Instagram precisa entender em 5 segundos o que você faz, onde fica e como agendar.</p>
+          <ul class="ticks good">
+            <li>Bio otimizada com cidade, especialidade e link para o site</li>
+            <li>Destaques organizados: serviços, regras, antes e depois, localização</li>
+            <li>Padrão visual que transmite profissionalismo</li>
+            <li>Direcionamento de conteúdo para atrair clientes do bairro</li>
+            <li>Instagram e site conversando entre si</li>
+          </ul>
+        </div>
+        <div class="pp-visual">
+          <div class="ig">
+            <div class="ig-top"><span class="ig-av"></span><div class="ig-stats"><b>Seu Estúdio</b><small>Nail designer · Seu bairro</small><small>📍 Agende pelo link 👇</small><small class="ig-link">seuestudio.com.br</small></div></div>
+            <div class="ig-hl"><span>Serviços</span><span>Regras</span><span>Antes/Depois</span><span>Local</span></div>
+            <div class="ig-grid"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="pillar-panel" data-panel="maps">
+        <div class="pp-text">
+          <p class="pp-role">Faz ser encontrada</p>
+          <h3>Google Maps posicionado: aparecer na hora da busca</h3>
+          <p>Quem pesquisa “manicure perto de mim” quer agendar agora. Estar bem posicionada no mapa é estar na frente dela nesse momento.</p>
+          <ul class="ticks good">
+            <li>Perfil da Empresa no Google completo e verificado</li>
+            <li>Categorias, serviços, horários e área de atendimento certos</li>
+            <li>Fotos do estúdio e dos trabalhos, atualizadas</li>
+            <li>Link para o site e para o WhatsApp</li>
+            <li>Estratégia para conquistar e responder avaliações</li>
+          </ul>
+        </div>
+        <div class="pp-visual">
+          <div class="map">
+            <svg class="map-roads" viewBox="0 0 300 220" aria-hidden="true"><path d="M0 70h300M0 150h300M80 0v220M200 0v220M0 210L300 10" stroke="#fff" stroke-width="10" fill="none" opacity=".9"/></svg>
+            <span class="map-pin other" style="left:22%;top:20%"></span>
+            <span class="map-pin other" style="left:78%;top:78%"></span>
+            <span class="map-pin you" style="left:52%;top:46%"><b>Seu Estúdio</b><small>★ 5,0 · 300 m</small></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="pillar-panel" data-panel="ads">
+        <div class="pp-text">
+          <p class="pp-role">Acelera</p>
+          <h3>Tráfego pago local: clientes novas já na primeira semana</h3>
+          <p>Em vez de esperar o algoritmo, colocamos suas unhas na tela de mulheres que moram ou trabalham perto do estúdio.</p>
+          <ul class="ticks good">
+            <li>Anúncios no Instagram e no Facebook num raio de poucos km</li>
+            <li>Público feminino da região, com interesse em beleza</li>
+            <li>Criativos feitos com as suas fotos e vídeos</li>
+            <li>Direcionamento para o seu WhatsApp e o seu site</li>
+            <li>Foco em preencher os dias mais fracos da semana</li>
+          </ul>
+        </div>
+        <div class="pp-visual">
+          <div class="radar small-radar" id="radar">
+            <span class="ring r1"></span><span class="ring r2"></span><span class="ring r3"></span>
+            <span class="sweep"></span>
+            <span class="pin">Seu estúdio</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 4. JORNADA -->
+<section class="sec dark" id="jornada">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>Como as frentes se conectam</p>
+    <h2 data-reveal>O caminho da cliente, <em>do anúncio à cadeira.</em></h2>
+    <ol class="journey" id="journey">
+      <li data-reveal style="--d:.05s"><span class="j-ico">📣</span><b>Vê o anúncio</b><small>Tráfego pago local</small></li>
+      <li data-reveal style="--d:.15s"><span class="j-ico">📍</span><b>Pesquisa e encontra</b><small>Google Maps</small></li>
+      <li data-reveal style="--d:.25s"><span class="j-ico">📸</span><b>Confere o perfil</b><small>Redes sociais</small></li>
+      <li data-reveal style="--d:.35s"><span class="j-ico">💅</span><b>Vê serviços e regras</b><small>Site profissional</small></li>
+      <li data-reveal style="--d:.45s"><span class="j-ico">💬</span><b>Chama para agendar</b><small>WhatsApp</small></li>
+      <li data-reveal style="--d:.55s" class="j-end"><span class="j-ico">📅</span><b>Agenda cheia</b><small>Resultado</small></li>
+    </ol>
+    <p class="journey-note" data-reveal>Cada ponto reforça o outro: quem vê o anúncio te encontra no Google, quem te acha no Google confere o Instagram, e todos chegam ao site prontos para agendar.</p>
+  </div>
+</section>
+
+<!-- 5. RESULTADOS -->
+<section class="sec light" id="resultados">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>O resultado que entregamos</p>
+    <h2 data-reveal>Menos tempo no celular. <em>Mais tempo atendendo.</em></h2>
+
+    <div class="outcomes">
+      <article class="outcome" data-reveal style="--d:.05s"><span class="o-ico">📈</span><h3>Clientes novas do bairro</h3><p>Seu estúdio passa a aparecer para quem procura manicure perto, no Google e no Instagram.</p></article>
+      <article class="outcome" data-reveal style="--d:.1s"><span class="o-ico">⏱</span><h3>Menos perguntas repetidas</h3><p>Serviços, regras e localização já respondidos no site. A conversa começa no “quero agendar”.</p></article>
+      <article class="outcome" data-reveal style="--d:.15s"><span class="o-ico">📅</span><h3>Agenda mais previsível</h3><p>Anúncios direcionados aos dias fracos ajudam a preencher segunda, terça e quarta.</p></article>
+      <article class="outcome" data-reveal style="--d:.2s"><span class="o-ico">✨</span><h3>Imagem profissional</h3><p>Site próprio, perfil organizado e Google completo fazem seu trabalho ser percebido como premium.</p></article>
+      <article class="outcome" data-reveal style="--d:.25s"><span class="o-ico">🧭</span><h3>Independência do algoritmo</h3><p>Você deixa de depender só de postar todo dia para ter cliente nova chegando.</p></article>
+      <article class="outcome" data-reveal style="--d:.3s"><span class="o-ico">🤝</span><h3>Clientes que voltam</h3><p>Quem chega bem informada e bem atendida vira cliente fiel de manutenção.</p></article>
+    </div>
+
+    <div class="toggle" role="tablist" data-reveal>
+      <button role="tab" aria-selected="false" data-tab="insta">Hoje</button>
+      <button role="tab" aria-selected="true" data-tab="full">Com a Vitrine Digital</button>
+      <span class="toggle-pill"></span>
+    </div>
+    <div class="compare" data-reveal>
+      <div class="compare-panel" data-panel="insta">
+        <div class="meter"><span style="--w:28%"></span></div>
+        <p class="meter-label">Presença digital: depende só das postagens</p>
+        <ul class="ticks bad">
+          <li>Quem pesquisa no Google não te encontra</li>
+          <li>WhatsApp cheio de “qual o valor?” e “tem horário?”</li>
+          <li>Agenda irregular, com dias vazios no começo da semana</li>
+        </ul>
+      </div>
+      <div class="compare-panel active" data-panel="full">
+        <div class="meter"><span style="--w:94%"></span></div>
+        <p class="meter-label">Presença digital: site + redes + Google + anúncios</p>
+        <ul class="ticks good">
+          <li>Aparece para quem procura manicure no bairro</li>
+          <li>Clientes chegam prontas para agendar</li>
+          <li>Fluxo de clientes novas que não depende só do algoritmo</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. MÉTODO -->
+<section class="sec nude" id="metodo">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>Como trabalhamos</p>
+    <h2 data-reveal>Do diagnóstico à agenda cheia, <em>sem tomar seu tempo.</em></h2>
+    <div class="method">
+      <div class="m-step" data-reveal style="--d:.05s"><span>1</span><h3>Diagnóstico</h3><p>Olhamos como seu estúdio aparece hoje no Google, no Instagram e no WhatsApp, e o que as concorrentes da região fazem.</p></div>
+      <div class="m-step" data-reveal style="--d:.15s"><span>2</span><h3>Estruturação</h3><p>Criamos o site, organizamos o perfil e posicionamos seu estúdio no Google Maps. Você só envia fotos e informações pelo WhatsApp.</p></div>
+      <div class="m-step" data-reveal style="--d:.25s"><span>3</span><h3>Ativação</h3><p>Colocamos a campanha local no ar, mostrando seu trabalho para mulheres a poucos quilômetros do estúdio.</p></div>
+      <div class="m-step" data-reveal style="--d:.35s"><span>4</span><h3>Ajuste</h3><p>Acompanhamos o que traz mais conversas e agendamentos, e refinamos para render mais.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. FAQ -->
+<section class="sec light" id="duvidas">
+  <div class="wrap narrow">
+    <p class="eyebrow" data-reveal>Dúvidas comuns</p>
+    <h2 data-reveal>Perguntas que <em>sempre aparecem.</em></h2>
+    <div class="faq" data-reveal>
+      <details><summary>Preciso entender de tecnologia?</summary><p>Não. Você envia fotos, serviços e regras pelo WhatsApp e nós cuidamos de todo o resto.</p></details>
+      <details><summary>Atendo em casa, funciona para mim?</summary><p>Sim. Ajustamos o Google e os anúncios para a sua área de atendimento, mesmo sem um estúdio comercial.</p></details>
+      <details><summary>Vou ter que postar todo dia?</summary><p>Não. A estratégia existe justamente para você não depender só de postagens para ter clientes novas.</p></details>
+      <details><summary>Em quanto tempo fica pronto?</summary><p>O site e o perfil ficam prontos em poucos dias depois que recebemos seu material. A campanha começa logo em seguida.</p></details>
+      <details><summary>Já tenho Instagram com seguidoras. Ainda faz sentido?</summary><p>Faz. Suas seguidoras já te conhecem; a estratégia traz quem ainda não conhece e está procurando manicure perto agora.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 8. CTA -->
+<section class="sec dark" id="contato">
+  <div class="wrap">
+    <div class="final-cta" data-reveal>
+      <p class="eyebrow">Próximo passo</p>
+      <p>Vamos colocar seu estúdio na frente de quem está procurando?</p>
+      <a class="btn btn-rose btn-lg shine" data-wa="Oi! Vi a apresentação da Vitrine Digital e quero entender como funciona para o meu estúdio.">Quero conversar no WhatsApp</a>
+      <small class="cta-sub">Sem compromisso: a gente entende seu estúdio e te mostra o caminho.</small>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p>Vitrine Digital · site, redes sociais, Google Maps e tráfego pago local para estúdios de unhas</p>
+</footer>
+
+<a class="sticky-cta" data-wa="Oi! Vi a apresentação da Vitrine Digital e quero saber mais.">💬 Quero minha vitrine</a>
+
+<script src="/script.js"></script>
+<script src="/apresentacao/apresentacao.js"></script>
+</body>
+</html>
